@@ -61,3 +61,12 @@ h2{margin:.2rem 0 .5rem}
 .chip{font:inherit;padding:.4rem 1rem;border:2px solid var(--ac);border-radius:2rem;background:#fff;color:var(--ac);font-weight:600}
 .chip.sel{background:var(--ac);color:#fff}
 .chip.fantasma{width:auto;height:auto}
+/* Sección 4: partituras A a F */
+.partituras{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:.4rem .6rem;margin:.4rem 0}
+.partitura{display:flex;align-items:center;gap:.5rem;padding:.25rem .5rem;background:#fff;border:2px solid var(--bor);border-radius:.6rem}
+.cab{display:flex;flex-direction:column;align-items:center;gap:.1rem;flex:none}
+.cab .btn{padding:.15rem .5rem;font-size:.8rem}
+.letra{font-size:1.3rem;line-height:1;color:var(--ac)}
+.pent-wrap.mini{--w:clamp(24px,4.2vw,40px);margin:0;padding:0}
+.pent.libre .celda{border-color:transparent}
+.numeros{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0 .8rem}
